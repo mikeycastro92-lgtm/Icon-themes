@@ -1,0 +1,42 @@
+[
+  {
+    "name": "Dark Minimal",
+    "description": "56 icons. Thin soft-white lines on charcoal.",
+    "url": "icon-themes/Dark-Minimal.zip",
+    "preview": "icon-theme-previews/Dark-Minimal.png",
+    "contact": {
+      "Twitter": ""
+    },
+    "version": "1.0"
+  },
+  {
+    "name": "Dark Halo",
+    "description": "56 icons. Glowing white lines on black.",
+    "url": "icon-themes/Dark-Halo.zip",
+    "preview": "icon-theme-previews/Dark-Halo.png",
+    "contact": {
+      "Twitter": ""
+    },
+    "version": "1.0"
+  },
+  {
+    "name": "Dark Moonlit",
+    "description": "56 icons. Ice blue glow on midnight.",
+    "url": "icon-themes/Dark-Moonlit.zip",
+    "preview": "icon-theme-previews/Dark-Moonlit.png",
+    "contact": {
+      "Twitter": ""
+    },
+    "version": "1.0"
+  },
+  {
+    "name": "Dark Ember",
+    "description": "56 icons. Red glow on black.",
+    "url": "icon-themes/Dark-Ember.zip",
+    "preview": "icon-theme-previews/Dark-Ember.png",
+    "contact": {
+      "Twitter": ""
+    },
+    "version": "1.0"
+  }
+]
