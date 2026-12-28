@@ -1,5 +1,45 @@
 [
   {
+    "name": "Dark Void",
+    "description": "56 icons. Small thin white symbols on pure black.",
+    "url": "icon-themes/Dark-Void.zip",
+    "preview": "icon-theme-previews/Dark-Void.png",
+    "contact": {
+      "Twitter": ""
+    },
+    "version": "1.0"
+  },
+  {
+    "name": "Dark Whisper",
+    "description": "56 icons. Small thin gray symbols on near-black.",
+    "url": "icon-themes/Dark-Whisper.zip",
+    "preview": "icon-theme-previews/Dark-Whisper.png",
+    "contact": {
+      "Twitter": ""
+    },
+    "version": "1.0"
+  },
+  {
+    "name": "Dark Slate",
+    "description": "56 icons. Small thin silver symbols on dark gray.",
+    "url": "icon-themes/Dark-Slate.zip",
+    "preview": "icon-theme-previews/Dark-Slate.png",
+    "contact": {
+      "Twitter": ""
+    },
+    "version": "1.0"
+  },
+  {
+    "name": "Dark Bone",
+    "description": "56 icons. Small thin warm off-white symbols on near-black.",
+    "url": "icon-themes/Dark-Bone.zip",
+    "preview": "icon-theme-previews/Dark-Bone.png",
+    "contact": {
+      "Twitter": ""
+    },
+    "version": "1.0"
+  },
+  {
     "name": "Dark Minimal",
     "description": "56 icons. Thin soft-white lines on charcoal.",
     "url": "icon-themes/Dark-Minimal.zip",

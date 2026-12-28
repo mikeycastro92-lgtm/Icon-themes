@@ -10,6 +10,30 @@ https://raw.githubusercontent.com/mikeycastro92-lgtm/Icon-themes/main/icon-theme
 
 ## Themes
 
+### Dark Void
+
+56 icons. Small thin white symbols on pure black.
+
+![Dark Void](icon-theme-previews/Dark-Void.png)
+
+### Dark Whisper
+
+56 icons. Small thin gray symbols on near-black.
+
+![Dark Whisper](icon-theme-previews/Dark-Whisper.png)
+
+### Dark Slate
+
+56 icons. Small thin silver symbols on dark gray.
+
+![Dark Slate](icon-theme-previews/Dark-Slate.png)
+
+### Dark Bone
+
+56 icons. Small thin warm off-white symbols on near-black.
+
+![Dark Bone](icon-theme-previews/Dark-Bone.png)
+
 ### Dark Minimal
 
 56 icons. Thin soft-white lines on charcoal.
