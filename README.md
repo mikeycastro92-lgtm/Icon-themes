@@ -12,7 +12,7 @@ https://raw.githubusercontent.com/mikeycastro92-lgtm/Icon-themes/main/icon-theme
 
 ### Dark Solid
 
-88 icons. Bold solid white symbols on pure black.
+118 icons. Bold solid white symbols on pure black.
 
 ![Dark Solid](icon-theme-previews/Dark-Solid.png)
 
