@@ -1,5 +1,15 @@
 [
   {
+    "name": "Dark Solid",
+    "description": "88 icons. Bold solid white symbols on pure black.",
+    "url": "icon-themes/Dark-Solid.zip",
+    "preview": "icon-theme-previews/Dark-Solid.png",
+    "contact": {
+      "Twitter": ""
+    },
+    "version": "1.0"
+  },
+  {
     "name": "Dark Void",
     "description": "56 icons. Small thin white symbols on pure black.",
     "url": "icon-themes/Dark-Void.zip",

@@ -10,6 +10,12 @@ https://raw.githubusercontent.com/mikeycastro92-lgtm/Icon-themes/main/icon-theme
 
 ## Themes
 
+### Dark Solid
+
+88 icons. Bold solid white symbols on pure black.
+
+![Dark Solid](icon-theme-previews/Dark-Solid.png)
+
 ### Dark Void
 
 56 icons. Small thin white symbols on pure black.
@@ -64,4 +70,4 @@ https://raw.githubusercontent.com/mikeycastro92-lgtm/Icon-themes/main/icon-theme
 2. Put a 500x500 preview in `icon-theme-previews/`.
 3. Add an entry to `icon-themes.json`.
 
-Symbols are from [Lucide](https://lucide.dev) (ISC License).
+Symbols are from [Lucide](https://lucide.dev) (ISC License). Dark Solid uses [Phosphor](https://phosphoricons.com) (MIT License).
